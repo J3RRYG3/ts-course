@@ -101,4 +101,13 @@ class Dog {}
 const d = new Dog();
 console.log(d instanceof Dog);
 
-//next class 6 - concatenation
+//concatenation
+let s1:string = "way";
+let s2:string = "2"
+let s3:string = "automation"
+
+//way1
+console.log(s1 + s2 +s3);
+
+//mixing strng and numbers
+console.log(10+20+s1+s2+s3)
